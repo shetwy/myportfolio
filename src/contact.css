@@ -1,0 +1,78 @@
+.contact-section {
+  padding: 48px 16px;
+  /* Smooth vertical gradient: pure black at top -> deep purple (#581c87) at bottom */
+  background: linear-gradient(to bottom, #000000 0%, #1a0a28 60%, #7c3a89 100%);
+  color: #fff;
+}
+
+.contact-container {
+  max-width: 720px;
+  margin: 0 auto;
+  /* Upper layer: solid black container for strong contrast over the purple background */
+  background: rgba(0,0,0,0.98); /* nearly solid black */
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.5);
+}
+
+.contact-container h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+  /* gradient clipped text like GetinTouch heading */
+  background: linear-gradient(-45deg, var(--color-light-blue), var(--color-light-purple), var(--color-light-blue), var(--color-light-purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+
+#contact-form {
+  display: grid;
+  gap: 12px;
+}
+#contact-form label {
+  font-size: 0.9rem;
+  color: #ddd;
+}
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.02);
+  color: #fff;
+  resize: vertical;
+}
+#contact-form button[type="submit"] {
+  background: #874ee9;
+  color: #000000;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+#contact-form button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.contact-alert {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+.contact-alert.success {
+  background: rgba(0,200,120,0.12);
+  color: #8ef1c2;
+}
+.contact-alert.error {
+  background: rgba(200,50,50,0.12);
+  color: #ffb3b3;
+}
+@media (max-width: 640px) {
+  .contact-container { padding: 16px; }
+}
